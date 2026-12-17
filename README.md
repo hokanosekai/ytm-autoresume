@@ -33,6 +33,13 @@ bunx web-ext build --overwrite-dest
 
 The zip lands in `web-ext-artifacts/`.
 
+## Release
+
+1. Bump `version` in `manifest.json` and commit.
+2. Tag and push: `git tag v1.2.3 && git push --tags` (the tag must match the manifest version).
+
+The release workflow lints, builds, attaches the zip to a GitHub release and submits the new version to addons.mozilla.org. The AMO step runs only when the `AMO_JWT_ISSUER` and `AMO_JWT_SECRET` secrets are set (keys from addons.mozilla.org/developers/addon/api/key/).
+
 ## Not affiliated
 
 Not affiliated with or endorsed by YouTube or Google. YouTube Music is a trademark of Google LLC.
