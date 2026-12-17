@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icons/icon-128.png" alt="Auto Resume for YouTube Music logo" width="128" height="128">
+</p>
+
 # Auto Resume for YouTube Music
 
 Firefox extension. YouTube Music pauses playback after a while and asks "Video paused. Continue watching?". This extension clicks "Yes" for you.
