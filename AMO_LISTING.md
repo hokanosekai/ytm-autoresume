@@ -7,7 +7,7 @@ Textes à copier dans le formulaire de soumission. Locale par défaut: anglais, 
 | Champ | Valeur |
 |-------|--------|
 | Name | Auto Resume for YouTube Music |
-| Add-on URL (slug) | `auto-resume-youtube-music` |
+| Add-on URL (slug) | `auto-resume-for-youtube-music` |
 | Category | Photos, Music & Videos |
 | License | MIT |
 | Support email | vide |
